@@ -223,7 +223,6 @@ export default function PricingModal({ onClose, plan }: PricingModalProps) {
               <form onSubmit={handleUploadSubmit}>
                 <div
                   className={`file-upload-area ${uploadedFile ? 'has-file' : ''}`}
-                  style={{ marginBottom: '1.5rem' }}
                   onDragOver={(e) => { e.preventDefault(); setDragOver(true) }}
                   onDragLeave={() => setDragOver(false)}
                   onDrop={(e) => { e.preventDefault(); setDragOver(false); const f = e.dataTransfer.files[0]; if (f) handleFileSelect(f) }}
